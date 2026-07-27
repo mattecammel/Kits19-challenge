@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Data and generated artefacts
+data/
+train_images/
+train_masks/
+models/
+*.nii
+*.nii.gz
+*.dcm
+*.pth
